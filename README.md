@@ -90,5 +90,4 @@ Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **And
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=isfafad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isfafad&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </div>
