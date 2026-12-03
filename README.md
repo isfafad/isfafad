@@ -6,7 +6,7 @@
     <a href="https://isfafad.dev" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-isfafad.dev-000000?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="https://linkedin.com/in/USERNAME-LINKEDIN" target="_blank">
+    <a href="https://linkedin.com/in/isfa-fadil-muhammad-778303289/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:isfafadilm797@gmail.com">
@@ -18,10 +18,10 @@
 ---
 
 ### 👨‍💻 About Me
-Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **Android Native**, arsitektur **Backend**, dan pengelolaan **On-Premise Server Infrastructure**. Senang membangun sistem yang efisien dari hulu ke hilir—mulai dari merancang REST API dan aplikasi mobile, hingga mengatur *containerization*, *automated CI/CD*, dan *network tunneling* secara mandiri.
+Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **Android Native**, arsitektur **Backend**, dan pengelolaan **On-Premise Server & Network Infrastructure**. Senang membangun dan menjaga sistem dari hulu ke hilir—mulai dari merancang REST API dan aplikasi mobile, mengatur *containerization* dan *automated CI/CD*, hingga memastikan konektivitas jaringan lokal tetap stabil.
 
-- 🔭 **Saat ini fokus pada:** Deployment & pemeliharaan sistem internal (QMS, HRIS, & R&D) berbasis Docker, Proxmox VE, dan self-hosted GitHub Actions, serta pengembangan web portofolio.
-- 🛠️ **Pendekatan kerja:** Pragmatis, *hands-on troubleshooting* dari lapisan fisik hingga aplikasi, dan gemar mengoptimalkan infrastruktur *open-source* (*self-hosted*).
+- 🔭 **Saat ini fokus pada:** Deployment & pemeliharaan sistem internal (QMS, HRIS, & R&D) berbasis Docker, Proxmox VE, dan self-hosted GitHub Actions, pemeliharaan jaringan lokal lintas area, serta pengembangan web portofolio.
+- 🛠️ **Pendekatan kerja:** Pragmatis, *hands-on troubleshooting* dari lapisan fisik (kabel & perangkat jaringan) hingga aplikasi, dan gemar mengoptimalkan infrastruktur *open-source* (*self-hosted*).
 - ⚡ **Di luar layar:** Rutin berenang dan mengeksplorasi wewangian (*fragrance enthusiast*).
 
 ---
@@ -66,7 +66,7 @@ Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **And
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale_%7C_FRP-242424?style=flat-square&logo=tailscale&logoColor=white)
-![MikroTik](https://img.shields.io/badge/MikroTik_RouterOS-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik_%28Basic%29-293239?style=flat-square&logo=mikrotik&logoColor=white)
 
 ---
 
@@ -74,6 +74,8 @@ Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **And
 
 - **Internal Enterprise Apps Infrastructure & CI/CD (QMS, HRIS & R&D)**  
   Mengelola *on-premise server* berbasis Proxmox VE dengan enkripsi LUKS, orkestrasi kontainer Docker Compose, Cloudflare Zero Trust Tunnel, serta pipeline **GitHub Actions self-hosted runner** untuk otomasi *deployment* aplikasi internal lintas pabrik.
+- **Local Network Maintenance & Troubleshooting**  
+  Menangani pemeliharaan jaringan LAN & Wi-Fi lintas divisi dan gedung, konfigurasi *Access Point* & *wireless extender*, terminasi serta pengecekan jalur fisik kabel RJ45, *troubleshooting* konektivitas perangkat kerja, serta konfigurasi dasar MikroTik RouterOS.
 - **Full-Stack E-Commerce & Recommendation System**  
   Membangun aplikasi Android (Kotlin) untuk pelanggan dan admin yang terintegrasi dengan Golang REST API, PostgreSQL, mesin rekomendasi Python FastAPI (TF-IDF & Cosine Similarity), *real-time chat*, serta cetak struk *thermal* Bluetooth.
 - **Outcome-Based Education (OBE) Mobile App**  
