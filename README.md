@@ -83,9 +83,10 @@ Lulusan S1 Informatika dengan ketertarikan kuat pada pengembangan aplikasi **And
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity & Streak
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=isfafad&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isfafad&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=isfafad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isfafad&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </div>
